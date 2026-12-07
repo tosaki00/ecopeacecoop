@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>푸른평화 소비자생활협동조합</title>
+<meta name="description" content="자연과 상생, 이웃과 협동. 대구 푸른평화 소비자생활협동조합 - 상인점·지산점·고산점 매장 안내와 생활재 소식.">
+<meta property="og:title" content="푸른평화 소비자생활협동조합">
+<meta property="og:description" content="자연과 상생, 이웃과 협동 · ECOPEACE COOP">
+<meta property="og:url" content="https://www.ecopeacecoop.co.kr/">
+<meta name="theme-color" content="#007D80">
+<link rel="icon" href="assets/symbol.png" type="image/png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* CI 색: 청록(워드마크) · 밝은 청록(물결) · 분홍 · 파랑 */
+:root{
+  --teal:#007D80; --teal-d:#00676A; --teal-l:#00AFBB; --teal-t:#E4F4F3;
+  --pink:#EE87B4; --pink-ink:#B8457A; --pink-t:#FCEAF2;
+  --blue:#2480C4; --blue-t:#E2EEF8;
+  --bg:#FFFFFF; --gray:#F4F6F6; --gray-2:#E9EDED; --ink:#1E2626; --ink-2:#5A6666; --line:#E1E6E6;
+  --f:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:20px}
+
+/* ── 상단 작은 메뉴 줄 ── */
+.util{background:var(--teal);color:#fff;font-size:13px}
+.util .wrap{display:flex;align-items:center;justify-content:space-between;height:36px;gap:12px}
+.util .slogan{opacity:.9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.util ul{display:flex;list-style:none;margin:0;padding:0}
+.util li a{display:block;padding:0 12px;line-height:36px;opacity:.92}
+.util li+li a{border-left:1px solid rgba(255,255,255,.3)}
+.util li a:hover{opacity:1;text-decoration:underline}
+.util li a.strong{font-weight:700;opacity:1}
+
+/* ── 헤더 / 큰 메뉴 ── */
+.hdr{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;height:80px;gap:24px}
+.logo{margin-right:auto;display:block}
+.logo img{height:40px;width:auto}
+.gnb{display:flex;list-style:none;margin:0;padding:0;height:100%}
+.gnb>li{position:relative;height:100%}
+.gnb>li>a{display:flex;align-items:center;height:100%;padding:0 26px;font-size:17px;font-weight:700;color:var(--ink)}
+.gnb>li:hover>a,.gnb>li:focus-within>a{color:var(--teal)}
+.gnb>li>a::after{content:"";position:absolute;left:26px;right:26px;bottom:-1px;height:3px;background:var(--teal);transform:scaleX(0);transition:transform .2s}
+.gnb>li:hover>a::after,.gnb>li:focus-within>a::after{transform:scaleX(1)}
+.sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:170px;background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;padding:10px 0;list-style:none;margin:0;
+  opacity:0;visibility:hidden;transition:opacity .15s;box-shadow:0 14px 30px -18px rgba(0,60,62,.35)}
+.gnb>li:hover .sub,.gnb>li:focus-within .sub{opacity:1;visibility:visible}
+.sub a{display:block;padding:8px 22px;font-size:15px;color:var(--ink-2);white-space:nowrap}
+.sub a:hover{color:var(--teal);background:var(--teal-t)}
+.menu-btn{all:unset;display:none;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;border-radius:10px}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{content:"";display:block;width:22px;height:2px;background:var(--ink);position:relative}
+.menu-btn span::before{position:absolute;top:-7px}.menu-btn span::after{position:absolute;top:7px}
+.mnav{display:none;border-top:1px solid var(--line);background:#fff;max-height:70vh;overflow:auto}
+.mnav details{border-bottom:1px solid var(--line)}
+.mnav summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:700;display:flex;justify-content:space-between}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary::after{content:"+";color:var(--teal);font-weight:700}
+.mnav details[open] summary::after{content:"–"}
+.mnav details a{display:block;padding:10px 32px;color:var(--ink-2);background:var(--gray)}
+
+/* ── 메인 슬라이드 ── */
+.visual{padding-top:24px}
+.slider{position:relative;border-radius:20px;overflow:hidden;height:clamp(340px,40vw,460px);background:var(--teal-t)}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s;display:flex;align-items:center}
+.slide.on{opacity:1;visibility:visible}
+@media (prefers-reduced-motion:reduce){.slide{transition:none}}
+.slide svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.slide .copy{position:relative;padding:0 clamp(28px,6vw,80px);max-width:640px}
+.slide .tag{display:inline-block;font-size:14px;font-weight:700;padding:5px 14px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--teal);margin-bottom:18px}
+.slide h2{margin:0;font-size:clamp(28px,4.2vw,50px);line-height:1.3;letter-spacing:-.03em;font-weight:800;color:#fff;text-shadow:0 2px 18px rgba(0,50,52,.25)}
+.slide p{margin:16px 0 26px;font-size:clamp(16px,1.6vw,20px);color:#fff;opacity:.95}
+.slide .go{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px;border-radius:999px;background:#fff;color:var(--teal);font-weight:700}
+.slide .go:hover{background:var(--teal-t)}
+.slide.light h2,.slide.light p{color:var(--ink);text-shadow:none}
+.slide.light .go{background:var(--teal);color:#fff}
+.ctrl{position:absolute;left:clamp(28px,6vw,80px);bottom:24px;display:flex;align-items:center;gap:10px;z-index:2}
+.dots{display:flex;gap:8px}
+.dots button{all:unset;cursor:pointer;width:10px;height:10px;border-radius:999px;background:rgba(255,255,255,.6);transition:width .2s}
+.dots button[aria-current="true"]{width:28px;background:#fff}
+.dots button:focus-visible,.pause:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.pause{all:unset;cursor:pointer;width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.25);color:#fff;display:grid;place-items:center;font-size:11px}
+.slider.light-ctrl .dots button{background:rgba(0,100,102,.3)}.slider.light-ctrl .dots button[aria-current="true"]{background:var(--teal)}
+.slider.light-ctrl .pause{background:rgba(0,100,102,.25)}
+
+/* ── 바로가기 배너 3개 ── */
+.quick3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.q{position:relative;border-radius:18px;padding:26px 28px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .2s}
+.q:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.q{transition:none}.q:hover{transform:none}}
+.q small{font-size:13px;font-weight:700;opacity:.8}
+.q b{font-size:22px;line-height:1.35;letter-spacing:-.02em;position:relative;z-index:1}
+.q .arr{font-size:14px;font-weight:700;position:relative;z-index:1}
+.q svg{position:absolute;right:-10px;bottom:-10px;width:130px;height:130px;opacity:.9}
+.q1{background:var(--teal);color:#fff}.q2{background:var(--pink-t);color:var(--pink-ink)}.q3{background:var(--blue-t);color:#1B5F93}
+
+/* ── 섹션 공통 ── */
+section{padding-block:80px}
+.sec-h{text-align:center;margin-bottom:40px}
+.sec-h h2{margin:0;font-size:clamp(26px,3vw,34px);letter-spacing:-.02em;color:var(--teal)}
+.sec-h p{margin:8px 0 0;color:var(--ink-2)}
+
+/* ── 소식 카드 3단 ── */
+.boards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.board{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.board .thumb{aspect-ratio:16/10;position:relative;overflow:hidden}
+.board .thumb svg{width:100%;height:100%}
+.board .body{padding:22px 24px 24px;flex:1;display:flex;flex-direction:column}
+.board h3{margin:0 0 12px;font-size:20px;color:var(--teal);display:flex;justify-content:space-between;align-items:center}
+.board h3 a{font-size:13px;color:var(--ink-2);font-weight:500}
+.board h3 a:hover{color:var(--teal)}
+.board ul{list-style:none;margin:0;padding:0;font-size:15px}
+.board li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px dashed var(--line)}
+.board li a{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.board li a:hover{color:var(--teal);text-decoration:underline}
+.board li time{color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums;flex:none}
+.board .empty{color:var(--ink-2);font-size:15px;border-top:1px dashed var(--line);padding-top:12px;margin:0}
+.board .empty a{color:var(--teal);font-weight:700}
+
+/* ── 조합 소개 ── */
+.about{background:var(--gray)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-text h2{font-size:clamp(26px,3vw,36px);line-height:1.35;letter-spacing:-.03em;margin:10px 0 18px}
+.about-text h2 em{font-style:normal;color:var(--teal)}
+.about-text .k{font-size:14px;font-weight:700;color:var(--pink-ink)}
+.about-text p{color:var(--ink-2);margin:0 0 14px}
+.history{list-style:none;margin:24px 0 0;padding:0;display:flex;gap:12px;flex-wrap:wrap}
+.history li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;min-width:140px}
+.history b{display:block;font-size:22px;color:var(--teal);font-variant-numeric:tabular-nums}
+.history span{font-size:14px;color:var(--ink-2)}
+.values{display:grid;gap:14px}
+.value{display:flex;gap:18px;align-items:center;background:#fff;border-radius:18px;padding:22px 24px;border:1px solid var(--line)}
+.value .ic{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center}
+.value .ic svg{width:30px;height:30px}
+.value h3{margin:0 0 2px;font-size:18px}
+.value p{margin:0;color:var(--ink-2);font-size:15px}
+
+/* ── 이달의 제철 ── */
+.season-box{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center;background:linear-gradient(135deg,var(--teal-t),#fff 70%);border:1px solid var(--line);border-radius:22px;padding:36px 40px}
+.season-box .mo{font-size:88px;font-weight:800;line-height:1;color:var(--teal);letter-spacing:-.04em}
+.season-box .mo small{font-size:30px;margin-left:4px}
+.season-box .mo-t{margin:10px 0 0;color:var(--ink-2);font-size:15px}
+.veg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.veg li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 8px;text-align:center;font-weight:700;font-size:15px}
+.veg .dot{width:44px;height:44px;margin:0 auto 10px;border-radius:50% 50% 50% 16%;transform:rotate(-12deg)}
+
+/* ── 매장 안내 ── */
+.store-ui{display:grid;grid-template-columns:5fr 7fr;gap:24px;align-items:stretch}
+.tabs{display:grid;gap:12px;align-content:start}
+.tab{all:unset;cursor:pointer;display:block;border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;background:#fff;transition:border-color .15s}
+.tab:hover{border-color:#C6D2D2}
+.tab[aria-selected="true"]{border-color:var(--teal);box-shadow:inset 5px 0 0 var(--teal);background:#FBFEFE}
+.tab:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tab .r1{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tab h3{margin:0;font-size:21px;color:var(--teal)}
+.tab .addr{margin:2px 0 10px;color:var(--ink-2);font-size:15px}
+.pill{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--gray-2);color:var(--ink-2);white-space:nowrap}
+.pill.open{background:var(--teal-t);color:var(--teal-d)}
+.pill.open::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal-l);margin-right:6px;vertical-align:1px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:5px 0;border-top:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.now td{color:var(--teal);font-weight:700}
+.hours .off{color:var(--pink-ink)}
+.map-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-height:440px}
+.map-card iframe{flex:1;width:100%;border:0;min-height:340px;background:var(--gray)}
+.map-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-top:1px solid var(--line)}
+.map-bar b{color:var(--teal)}
+.map-bar .links{display:flex;gap:8px}
+.map-bar a{font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line)}
+.map-bar a:hover{border-color:var(--teal);color:var(--teal)}
+.stores .fine{font-size:14px;color:var(--ink-2);margin:16px 0 0}
+
+/* ── 아이콘 바로가기 ── */
+.links-sec{background:var(--gray);padding-block:64px}
+.icons{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.icons a{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;font-weight:700;font-size:15px}
+.icons .ic{width:86px;height:86px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;transition:transform .2s,border-color .2s}
+.icons a:hover .ic{transform:translateY(-4px);border-color:var(--teal)}
+@media (prefers-reduced-motion:reduce){.icons .ic{transition:none}.icons a:hover .ic{transform:none}}
+.icons svg{width:40px;height:40px}
+
+/* ── 푸터 ── */
+.ftr{background:#3B4545;color:#C3CCCC;font-size:14px;padding-top:48px}
+.ftr .top{display:grid;grid-template-columns:1.1fr 2fr;gap:40px;padding-bottom:36px}
+.ftr .flogo{display:inline-block;background:#fff;border-radius:12px;padding:12px 16px}
+.ftr .flogo img{height:30px;width:auto}
+.ftr p{margin:16px 0 0}
+.ftr h4{margin:0 0 8px;color:#fff;font-size:15px}
+.ftr .shops{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ftr .shops div{line-height:1.8}
+.ftr .sns{display:flex;gap:10px;margin-top:18px}
+.ftr .sns a{width:38px;height:38px;border-radius:50%;background:var(--pink);display:grid;place-items:center}
+.ftr .sns svg{width:20px;height:20px}
+.ftr .bottom{border-top:1px solid rgba(255,255,255,.12);padding-block:18px calc(18px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#9AA6A6}
+.ftr .bottom a{color:#fff}
+
+/* ── 반응형 ── */
+@media (max-width:1024px){
+  .gnb{display:none}.menu-btn{display:inline-flex}.mnav.open{display:block}
+  .about-grid,.store-ui,.ftr .top{grid-template-columns:1fr}
+  .season-box{grid-template-columns:1fr;padding:28px}
+  .veg{grid-template-columns:repeat(3,1fr)}
+  .boards{grid-template-columns:1fr 1fr}
+  .icons{grid-template-columns:repeat(3,1fr);row-gap:28px}
+}
+@media (max-width:720px){
+  .util .slogan{display:none}.util .wrap{justify-content:flex-end}
+  .hdr .wrap{height:64px}.logo img{height:30px}
+  .visual{padding-top:12px}.visual .wrap{padding-inline:12px}
+  .slider{border-radius:16px;height:400px}
+  .slide{align-items:flex-start;padding-top:40px}
+  .quick3,.boards{grid-template-columns:1fr}
+  .q{min-height:120px}
+  section{padding-block:60px}
+  .veg{grid-template-columns:repeat(3,1fr);gap:10px}
+  .ftr .shops{grid-template-columns:1fr}
+  .map-card{min-height:0}
+}
+@media (max-width:380px){.logo img{height:26px}}
+</style>
+</head>
+<body>
+
+<!-- 상단 작은 메뉴 -->
+<div class="util">
+  <div class="wrap">
+    <span class="slogan">자연과 상생, 이웃과 협동 · ECOPEACE COOP</span>
+    <ul>
+      <li><a href="#about">생협 소개</a></li>
+      <li><a href="#stores">매장 안내</a></li>
+      <li><a class="strong" href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener">인스타그램</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- 헤더 -->
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="assets/logo.png" alt="푸른평화 소비자생활협동조합" width="418" height="48"></a>
+    <nav aria-label="주 메뉴">
+      <ul class="gnb">
+        <li><a href="#about">생협 소개</a>
+          <ul class="sub"><li><a href="#about">푸른평화생협은</a></li><li><a href="#history">걸어온 길</a></li><li><a href="#values">우리가 하는 일</a></li></ul></li>
+        <li><a href="#stores">이용안내</a>
+          <ul class="sub"><li><a href="#stores">매장 안내</a></li><li><a href="#stores">영업시간</a></li><li><a href="#stores">오시는 길</a></li></ul></li>
+        <li><a href="#news">생협 소식</a>
+          <ul class="sub"><li><a href="#news">생활재 소식</a></li><li><a href="#news">매장 소식</a></li><li><a href="#news">생산지 이야기</a></li></ul></li>
+        <li><a href="#season">이달의 제철</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><span></span></button>
+  </div>
+  <div class="mnav" id="mnav">
+    <details><summary>생협 소개</summary><a href="#about">푸른평화생협은</a><a href="#history">걸어온 길</a><a href="#values">우리가 하는 일</a></details>
+    <details><summary>이용안내</summary><a href="#stores">매장 안내</a><a href="#stores">영업시간</a><a href="#stores">오시는 길</a></details>
+    <details><summary>생협 소식</summary><a href="#news">생활재 소식</a><a href="#news">매장 소식</a><a href="#news">생산지 이야기</a></details>
+    <details><summary>이달의 제철</summary><a href="#season">이달의 제철 농산물</a></details>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 메인 슬라이드 -->
+  <div class="visual">
+    <div class="wrap">
+      <div class="slider" id="slider" aria-roledescription="carousel" aria-label="주요 소식">
+        <div class="slide on" role="group" aria-roledescription="slide" aria-label="1 / 3">
+          <svg class="bg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00AFBB"/><stop offset="1" stop-color="#007D80"/></linearGradient></defs>
+            <rect width="1200" height="460" fill="url(#g1)"/>
+            <circle cx="930" cy="150" r="80" fill="#EE87B4" opacity=".9"/>
+            <circle cx="930" cy="150" r="125" fill="#EE87B4" opacity=".15"/>
+            <path d="M560 340C700 285 840 290 980 320S1150 330 1200 300V460H560Z" fill="#7FD3CF" opacity=".55"/>
+            <path d="M480 390C680 345 900 350 1200 370V460H480Z" fill="#00676A"/>
+            <g fill="none" stroke="#7FD3CF" stroke-width="4" stroke-linecap="round" opacity=".5"><path d="M520 420C720 392 950 394 1200 410"/><path d="M560 446C760 420 960 420 1200 436"/></g>
+            <g transform="translate(760 395)"><path d="M0 0v-30" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M0-22c0-14 10-21 22-21 0 14-10 21-22 21z" fill="#B7E8E4"/><path d="M0-17c0-11-8-16-18-16 0 11 8 16 18 16z" fill="#fff"/></g>
+            <g transform="translate(880 388)"><path d="M0 0v-24" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M0-18c0-11 8-17 18-17 0 11-8 17-18 17z" fill="#B7E8E4"/><path d="M0-14c0-9-6-13-14-13 0 9 6 13 14 13z" fill="#fff"/></g>
+            <g transform="translate(1010 392)"><path d="M0 0v-28" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M0-20c0-13 9-19 20-19 0 13-9 19-20 19z" fill="#B7E8E4"/><path d="M0-16c0-10-7-15-16-15 0 10 7 15 16 15z" fill="#fff"/></g>
+          </svg>
+          <div class="copy">
+            <span class="tag">푸른평화 소비자생활협동조합</span>
+            <h2>자연과 상생,<br>이웃과 협동</h2>
+            <p>믿을 수 있는 먹거리로 건강한 밥상과 푸른 지구를 함께 지켜요.</p>
+            <a class="go" href="#about">생협 알아보기 →</a>
+          </div>
+        </div>
+        <div class="slide light" role="group" aria-roledescription="slide" aria-label="2 / 3">
+          <svg class="bg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="1200" height="460" fill="#FCEAF2"/>
+            <circle cx="900" cy="230" r="190" fill="#fff"/>
+            <circle cx="840" cy="210" r="62" fill="#F0A32E"/><path d="M840 148c-6-12-18-18-30-15 6 12 18 18 30 15z" fill="#2C8A4A"/>
+            <circle cx="960" cy="190" r="48" fill="#F3C63F"/>
+            <ellipse cx="930" cy="300" rx="80" ry="34" fill="#E8E2CF"/><path d="M1000 290c20-30 40-40 60-38-10 22-30 34-60 38z" fill="#5BAA4A"/>
+            <circle cx="760" cy="310" r="30" fill="#EE87B4"/>
+          </svg>
+          <div class="copy">
+            <span class="tag">이달의 제철</span>
+            <h2>지금 가장<br>맛있는 것들</h2>
+            <p>제철에 난 먹거리가 가장 맛있고 건강해요.</p>
+            <a class="go" href="#season">제철 농산물 보기 →</a>
+          </div>
+        </div>
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="3 / 3">
+          <svg class="bg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2480C4"/><stop offset="1" stop-color="#00AFBB"/></linearGradient></defs>
+            <rect width="1200" height="460" fill="url(#g3)"/>
+            <g transform="translate(800 70) rotate(6)"><rect width="240" height="320" rx="34" fill="#fff"/><rect x="18" y="56" width="204" height="204" rx="12" fill="#E4F4F3"/><circle cx="120" cy="158" r="48" fill="#EE87B4"/><path d="M120 120c0-20 14-30 32-30 0 20-14 30-32 30z" fill="#00AFBB"/><rect x="18" y="20" width="90" height="16" rx="8" fill="#E1E6E6"/><rect x="18" y="276" width="140" height="12" rx="6" fill="#E1E6E6"/><rect x="18" y="296" width="100" height="12" rx="6" fill="#E1E6E6"/></g>
+            <circle cx="770" cy="110" r="22" fill="#EE87B4"/><circle cx="1090" cy="380" r="30" fill="#fff" opacity=".25"/>
+          </svg>
+          <div class="copy">
+            <span class="tag">새 소식</span>
+            <h2>인스타그램을<br>시작했어요</h2>
+            <p>새로 들어온 생활재와 매장 소식을 가장 먼저 전해 드려요.</p>
+            <a class="go" href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener">@ecopeacecoop 팔로우 →</a>
+          </div>
+        </div>
+        <div class="ctrl"><div class="dots" id="dots"></div><button class="pause" id="pause" type="button" aria-label="자동 넘김 멈춤">❚❚</button></div>
+      </div>
+
+      <!-- 바로가기 배너 3개 -->
+      <div class="quick3">
+        <a class="q q1" href="#stores">
+          <small>매장 안내</small><b>가까운 매장<br>찾아보기</b><span class="arr">상인 · 지산 · 고산 →</span>
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12c-16 0-28 12-28 28 0 22 28 48 28 48s28-26 28-48c0-16-12-28-28-28z" fill="#00AFBB" opacity=".55"/><circle cx="50" cy="40" r="10" fill="#fff"/></svg>
+        </a>
+        <a class="q q2" href="#season">
+          <small>이달의 제철</small><b id="qMonth">12월에 맛있는<br>제철 먹거리</b><span class="arr">보러 가기 →</span>
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="52" cy="58" r="30" fill="#EE87B4" opacity=".6"/><path d="M52 28c-3-9-11-13-19-11 3 9 11 13 19 11z" fill="#00AFBB"/></svg>
+        </a>
+        <a class="q q3" href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener">
+          <small>인스타그램</small><b>생활재 소식<br>받아보기</b><span class="arr">@ecopeacecoop →</span>
+          <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#2480C4" stroke-width="7" opacity=".5"><rect x="22" y="22" width="60" height="60" rx="18"/><circle cx="52" cy="52" r="14"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 생협 소식 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-h"><h2>푸른평화 소식</h2><p>생활재와 매장, 생산지 이야기를 전해 드려요.</p></div>
+      <div class="boards" id="boards"></div>
+    </div>
+  </section>
+
+  <!-- 생협 소개 -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <span class="k">푸른평화생협은</span>
+        <h2>사는 사람이 주인인 가게,<br><em>푸른평화 소비자생활협동조합</em></h2>
+        <p>푸른평화생협은 지구를 살리자는 작은 환경운동에서 시작했습니다. 우리 아이들에게 안전한 먹거리를 먹이고 싶었던 이웃들이 조합원으로 모여 생산자와 직접 손을 잡았습니다.</p>
+        <p>생협은 이윤을 위해 물건을 파는 곳이 아니라 조합원이 함께 출자하고 운영하는 협동조합입니다. 물품을 고르는 기준도, 생산자와의 약속도 조합원이 함께 정합니다.</p>
+        <ul class="history" id="history">
+          <li><b>1990</b><span>푸른평화운동 시작</span></li>
+          <li><b>1993</b><span>상인동 첫 매장</span></li>
+          <li><b>3곳</b><span>상인 · 지산 · 고산</span></li>
+        </ul>
+      </div>
+      <div class="values" id="values">
+        <div class="value"><div class="ic" style="background:var(--teal-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#007D80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27V14"/><path d="M16 17c0-5 3.5-8 9-8 0 5-3.5 8-9 8z"/><path d="M16 20c0-4.4-3-7-7.5-7 0 4.4 3 7 7.5 7z"/><path d="M6 27h20"/></svg></div><div><h3>안전한 먹거리</h3><p>친환경으로 기른 농산물과 꼼꼼히 살핀 가공품을 공급합니다.</p></div></div>
+        <div class="value"><div class="ic" style="background:var(--pink-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#B8457A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="10" r="4"/><circle cx="22" cy="11" r="3.4"/><path d="M4 26c0-4 3-7 7-7s7 3 7 7"/><path d="M17.5 26c0-3.3 2-6 5-6s5 2.7 5 6"/></svg></div><div><h3>이웃과 협동</h3><p>조합원과 생산자가 서로 믿고 오래 가는 약속을 지켜 갑니다.</p></div></div>
+        <div class="value"><div class="ic" style="background:var(--blue-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#2480C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11"/><path d="M5 16h22"/><path d="M16 5c3.5 3.3 5 7 5 11s-1.5 7.7-5 11c-3.5-3.3-5-7-5-11s1.5-7.7 5-11z"/></svg></div><div><h3>자연과 상생</h3><p>지역 농업을 살리고 지구를 생각하는 살림을 함께 실천합니다.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 이달의 제철 -->
+  <section id="season">
+    <div class="wrap">
+      <div class="sec-h"><h2>이달의 제철</h2><p>제철에 나는 대표 농산물이에요. 매장 입고 소식은 인스타그램에서 확인해 주세요.</p></div>
+      <div class="season-box">
+        <div><div class="mo" id="mo">12<small>월</small></div><p class="mo-t">달이 바뀌면 자동으로 바뀌어요.</p></div>
+        <ul class="veg" id="veg"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 매장 안내 -->
+  <section class="stores" id="stores" style="background:var(--gray)">
+    <div class="wrap">
+      <div class="sec-h"><h2>매장 안내</h2><p>가까운 매장을 선택하면 위치와 영업시간을 볼 수 있어요.</p></div>
+      <div class="store-ui">
+        <div class="tabs" role="tablist" aria-label="매장 선택" id="tabs"></div>
+        <div class="map-card" role="tabpanel" id="panel" style="background:#fff">
+          <iframe id="map" title="매장 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-bar"><b id="mapName"></b><div class="links"><a id="naver" target="_blank" rel="noopener">네이버 지도</a><a id="kakao" target="_blank" rel="noopener">카카오맵</a></div></div>
+        </div>
+      </div>
+      <p class="fine">명절·공휴일 영업시간은 매장마다 다를 수 있어요. 인스타그램 공지를 확인해 주세요.</p>
+    </div>
+  </section>
+
+  <!-- 아이콘 바로가기 -->
+  <section class="links-sec" aria-labelledby="links-t" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-h"><h2 id="links-t">푸른평화 바로가기</h2></div>
+      <ul class="icons">
+        <li><a href="#stores"><span class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#007D80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6c-6 0-11 5-11 11 0 9 11 17 11 17s11-8 11-17c0-6-5-11-11-11z"/><circle cx="20" cy="17" r="4"/></svg></span>매장 찾기</a></li>
+        <li><a href="#stores"><span class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#2480C4" stroke-width="2.4" stroke-linecap="round"><circle cx="20" cy="20" r="13"/><path d="M20 12v8l5 4"/></svg></span>영업시간</a></li>
+        <li><a href="#season"><span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="23" r="11" fill="#EE87B4"/><path d="M20 12c-2-5-6-7-10-6 2 5 6 7 10 6z" fill="#00AFBB"/></svg></span>이달의 제철</a></li>
+        <li><a href="#about"><span class="ic"><img src="assets/symbol.png" alt="" width="40" height="40"></span>생협 소개</a></li>
+        <li><a href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#B8457A" stroke-width="2.4"><rect x="8" y="8" width="24" height="24" rx="7"/><circle cx="20" cy="20" r="5.5"/><circle cx="27" cy="13" r="1.3" fill="#B8457A" stroke="none"/></svg></span>인스타그램</a></li>
+        <li><a href="https://map.naver.com/p/search/%ED%91%B8%EB%A5%B8%ED%8F%89%ED%99%94%EC%83%9D%ED%98%91" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#007D80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30l6-20 6 14 6-8 6 14"/></svg></span>길찾기</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <span class="flogo"><img src="assets/logo.png" alt="푸른평화 소비자생활협동조합" width="418" height="48"></span>
+        <p>자연과 상생, 이웃과 협동 · ECOPEACE COOP</p>
+        <div class="sns"><a href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener" aria-label="인스타그램"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></a></div>
+      </div>
+      <div class="shops" id="fshops"></div>
+    </div>
+  </div>
+  <div class="bottom wrap"><span>© <span id="yr">2026</span> 푸른평화 소비자생활협동조합. All rights reserved.</span><span><a href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener">@ecopeacecoop</a></span></div>
+</footer>
+
+<script>
+(function(){
+  /* ════════ 여기만 고치면 됩니다 ════════ */
+
+  // 매장 정보 (시간은 24시 기준, 휴무는 null)
+  var STORES = [
+    {id:'sangin', name:'상인점', addr:'대구 달서구 상인로 116-1', wd:[10,19], sat:[10,18], sun:null},
+    {id:'jisan',  name:'지산점', addr:'대구 수성구 지산로3길 128', wd:[10,19], sat:[10,18], sun:[9,13]},
+    {id:'gosan',  name:'고산점', addr:'대구 수성구 시지로3길 48', wd:[10,19], sat:[10,18], sun:null}
+  ];
+
+  // 소식 목록: 인스타에 올린 글 주소(link)와 함께 맨 위에 추가하세요. 최신 4개만 보여요.
+  // 예) {title:'유기농 단호박 입고', date:'2026-12-10', link:'https://www.instagram.com/p/xxxx/'},
+  var NEWS = {
+    goods: [],   // 생활재 소식
+    store: [],   // 매장 소식
+    farm:  []    // 생산지 이야기
+  };
+
+  /* ═══════════════════════════════════ */
+
+  var SEASON={
+    1:[['시금치','#4E8B3A'],['무','#E2DCC8'],['배추','#B9D18C'],['귤','#E88A2E'],['우엉','#8A6A45'],['연근','#D8C3A5']],
+    2:[['시금치','#4E8B3A'],['냉이','#7FA650'],['달래','#9CC27A'],['한라봉','#E88A2E'],['우엉','#8A6A45'],['연근','#D8C3A5']],
+    3:[['냉이','#7FA650'],['달래','#9CC27A'],['쑥','#8BAA6A'],['봄동','#B9D18C'],['딸기','#D9473F'],['미나리','#5E9B48']],
+    4:[['쑥','#8BAA6A'],['두릅','#6E9A45'],['미나리','#5E9B48'],['딸기','#D9473F'],['취나물','#7A9A55'],['양배추','#C9DDA2']],
+    5:[['양파','#C79A5A'],['마늘종','#7FA650'],['완두콩','#8DB255'],['참외','#F0C53A'],['상추','#9CC27A'],['아스파라거스','#6E9A45']],
+    6:[['감자','#C9A86A'],['매실','#A6C84F'],['오이','#5E9B48'],['애호박','#9CC27A'],['블루베리','#4A5BA8'],['마늘','#E2DCC8']],
+    7:[['옥수수','#F0C53A'],['복숭아','#F2A38A'],['토마토','#D9473F'],['가지','#6A3F7A'],['수박','#4E8B3A'],['풋고추','#5E9B48']],
+    8:[['복숭아','#F2A38A'],['포도','#6A3F7A'],['옥수수','#F0C53A'],['고추','#C8372D'],['깻잎','#4E8B3A'],['수박','#4E8B3A']],
+    9:[['사과','#C8372D'],['배','#E3C77A'],['고구마','#9A4E6A'],['밤','#8A5A35'],['대추','#A33A2A'],['표고버섯','#8A6A45']],
+    10:[['사과','#C8372D'],['고구마','#9A4E6A'],['단감','#E07A2E'],['밤','#8A5A35'],['땅콩','#C9A86A'],['배','#E3C77A']],
+    11:[['배추','#B9D18C'],['무','#E2DCC8'],['단감','#E07A2E'],['생강','#D8B26A'],['귤','#E88A2E'],['쪽파','#7FA650']],
+    12:[['배추','#B9D18C'],['무','#E2DCC8'],['귤','#E88A2E'],['유자','#F0C53A'],['시금치','#4E8B3A'],['우엉','#8A6A45']]
+  };
+  var IG='https://www.instagram.com/ecopeacecoop/';
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function kst(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Seoul'}))}
+  function fmt(h){return (h<10?'0':'')+h+':00'}
+  function dk(d){return d===0?'sun':(d===6?'sat':'wd')}
+  function status(s,n){var t=s[dk(n.getDay())],h=n.getHours()+n.getMinutes()/60;
+    if(!t)return{txt:'오늘 휴무',open:false};
+    if(h<t[0])return{txt:fmt(t[0])+' 문 열어요',open:false};
+    if(h<t[1])return{txt:'영업 중 · '+fmt(t[1])+'까지',open:true};
+    return{txt:'오늘 영업 종료',open:false}}
+  var now=kst(), m=now.getMonth()+1;
+  document.getElementById('yr').textContent=now.getFullYear();
+
+  /* 슬라이드 */
+  var slider=document.getElementById('slider'),slides=slider.querySelectorAll('.slide'),dots=document.getElementById('dots'),cur=0,timer=null,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(function(_,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(i+1)+'번째 배너');b.onclick=function(){go(i);restart()};dots.appendChild(b)});
+  function go(i){cur=(i+slides.length)%slides.length;slides.forEach(function(s,j){s.classList.toggle('on',j===cur);s.setAttribute('aria-hidden',String(j!==cur))});
+    dots.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-current',String(j===cur))});
+    slider.classList.toggle('light-ctrl',slides[cur].classList.contains('light'))}
+  function restart(){clearInterval(timer);if(playing)timer=setInterval(function(){go(cur+1)},5500)}
+  var pb=document.getElementById('pause');
+  function syncPause(){pb.textContent=playing?'❚❚':'▶';pb.setAttribute('aria-label',playing?'자동 넘김 멈춤':'자동 넘김 시작')}
+  pb.onclick=function(){playing=!playing;syncPause();restart()};
+  slider.addEventListener('mouseenter',function(){clearInterval(timer)});slider.addEventListener('mouseleave',restart);
+  slider.addEventListener('focusin',function(){clearInterval(timer)});slider.addEventListener('focusout',restart);
+  go(0);syncPause();restart();
+
+  /* 소식 카드 */
+  var BOARDS=[
+    {k:'goods',title:'생활재 소식',art:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#E4F4F3"/><circle cx="230" cy="70" r="46" fill="#00AFBB" opacity=".35"/><path d="M80 170l20-80h120l20 80z" fill="#fff"/><path d="M120 90c0-26 16-40 40-40s40 14 40 40" fill="none" stroke="#007D80" stroke-width="7" stroke-linecap="round"/><circle cx="140" cy="128" r="18" fill="#EE87B4"/><circle cx="180" cy="134" r="14" fill="#F3C63F"/><path d="M160 100c0-14 9-20 20-20 0 14-9 20-20 20z" fill="#00AFBB"/></svg>'},
+    {k:'store',title:'매장 소식',art:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#FCEAF2"/><rect x="90" y="70" width="140" height="100" rx="6" fill="#fff"/><path d="M80 74h160l-12-30H92z" fill="#EE87B4"/><path d="M80 74h160" stroke="#B8457A" stroke-width="4"/><rect x="140" y="112" width="40" height="58" rx="4" fill="#E4F4F3"/><rect x="104" y="92" width="26" height="22" rx="3" fill="#E2EEF8"/><rect x="190" y="92" width="26" height="22" rx="3" fill="#E2EEF8"/></svg>'},
+    {k:'farm',title:'생산지 이야기',art:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#E2EEF8"/><circle cx="250" cy="60" r="26" fill="#EE87B4"/><path d="M0 130c80-30 160-30 320 0v70H0z" fill="#7FD3CF"/><path d="M0 160c100-24 200-24 320 0v40H0z" fill="#007D80"/><g fill="none" stroke="#B7E8E4" stroke-width="4" stroke-linecap="round"><path d="M20 182c90-18 190-18 280 0"/></g><g transform="translate(110 150)"><path d="M0 0v-20" stroke="#fff" stroke-width="3"/><path d="M0-14c0-9 6-14 14-14 0 9-6 14-14 14z" fill="#fff"/></g><g transform="translate(180 148)"><path d="M0 0v-20" stroke="#fff" stroke-width="3"/><path d="M0-14c0-9 6-14 14-14 0 9-6 14-14 14z" fill="#fff"/></g></svg>'}
+  ];
+  document.getElementById('boards').innerHTML=BOARDS.map(function(b){
+    var list=(NEWS[b.k]||[]).slice(0,4);
+    var inner=list.length?'<ul>'+list.map(function(n){return '<li><a href="'+esc(n.link||IG)+'" target="_blank" rel="noopener">'+esc(n.title)+'</a><time>'+esc((n.date||'').replace(/-/g,'.').slice(5))+'</time></li>'}).join('')+'</ul>'
+      :'<p class="empty">첫 소식을 준비하고 있어요. 그동안 <a href="'+IG+'" target="_blank" rel="noopener">인스타그램</a>에서 만나요.</p>';
+    return '<article class="board"><div class="thumb" aria-hidden="true">'+b.art+'</div><div class="body"><h3>'+b.title+'<a href="'+IG+'" target="_blank" rel="noopener">더보기 +</a></h3>'+inner+'</div></article>';
+  }).join('');
+
+  /* 이달의 제철 */
+  document.getElementById('mo').innerHTML=m+'<small>월</small>';
+  document.getElementById('qMonth').innerHTML=m+'월에 맛있는<br>제철 먹거리';
+  document.getElementById('veg').innerHTML=SEASON[m].map(function(v){return '<li><div class="dot" style="background:'+v[1]+'" aria-hidden="true"></div>'+v[0]+'</li>'}).join('');
+
+  /* 매장 탭 + 지도 */
+  var tabs=document.getElementById('tabs'),key=dk(now.getDay());
+  function row(k,label,t){return '<tr'+(k===key?' class="now"':'')+'><td>'+label+'</td><td'+(t?'':' class="off"')+'>'+(t?fmt(t[0])+' ~ '+fmt(t[1]):'휴무')+'</td></tr>'}
+  tabs.innerHTML=STORES.map(function(s,i){var st=status(s,now);
+    return '<button class="tab" type="button" role="tab" id="tab-'+s.id+'" aria-controls="panel" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'" data-i="'+i+'">'+
+      '<span class="r1"><h3>'+s.name+'</h3><span class="pill'+(st.open?' open':'')+'">'+st.txt+'</span></span><p class="addr">'+s.addr+'</p>'+
+      '<table class="hours"><tbody>'+row('wd','월 ~ 금',s.wd)+row('sat','토요일',s.sat)+row('sun','일요일',s.sun)+'</tbody></table></button>'}).join('');
+  var btns=tabs.querySelectorAll('.tab');
+  function enc(s){return encodeURIComponent(s)}
+  function select(i,focus){var s=STORES[i];
+    btns.forEach(function(b,j){b.setAttribute('aria-selected',String(j===i));b.tabIndex=j===i?0:-1});
+    if(focus)btns[i].focus();
+    document.getElementById('panel').setAttribute('aria-labelledby','tab-'+s.id);
+    document.getElementById('map').src='https://maps.google.com/maps?q='+enc(s.addr)+'&hl=ko&z=16&output=embed';
+    document.getElementById('mapName').textContent='푸른평화생협 '+s.name;
+    document.getElementById('naver').href='https://map.naver.com/p/search/'+enc(s.addr);
+    document.getElementById('kakao').href='https://map.kakao.com/link/search/'+enc(s.addr)}
+  btns.forEach(function(b){b.addEventListener('click',function(){select(+b.dataset.i)})});
+  tabs.addEventListener('keydown',function(e){var c=[].indexOf.call(btns,document.activeElement);if(c<0)return;
+    if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();select((c+1)%btns.length,true)}
+    if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();select((c-1+btns.length)%btns.length,true)}});
+  select(0);
+
+  /* 푸터 매장 */
+  function line(label,t){return label+' '+(t?fmt(t[0])+'~'+fmt(t[1]):'휴무')}
+  document.getElementById('fshops').innerHTML=STORES.map(function(s){return '<div><h4>'+s.name+'</h4>'+s.addr+'<br>'+line('평일',s.wd)+' · '+line('토',s.sat)+'<br>'+line('일',s.sun)+'</div>'}).join('');
+
+  /* 모바일 메뉴 */
+  var mb=document.getElementById('menuBtn'),mn=document.getElementById('mnav');
+  mb.onclick=function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',String(o));mb.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기')};
+  mn.addEventListener('click',function(e){if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+})();
+</script>
+</body>
+</html>
