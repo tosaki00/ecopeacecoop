@@ -171,12 +171,12 @@ section{padding-block:80px}
 .hours tr.now td{color:var(--teal);font-weight:700}
 .hours .off{color:var(--pink-ink)}
 .map-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-height:440px}
-.map-card iframe{flex:1;width:100%;border:0;min-height:340px;background:var(--gray)}
+.map-card iframe{flex:1;width:100%;border:0;min-height:300px;background:var(--gray)}
 .map-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-top:1px solid var(--line)}
 .map-bar b{color:var(--teal)}
 .map-bar .links{display:flex;gap:8px}
-.map-bar a{font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line)}
-.map-bar a:hover{border-color:var(--teal);color:var(--teal)}
+.map-bar .links a{font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line)}
+.map-bar .links a:hover{border-color:var(--teal);color:var(--teal)}
 .stores .fine{font-size:14px;color:var(--ink-2);margin:16px 0 0}
 
 /* ── 아이콘 바로가기 ── */
@@ -226,6 +226,15 @@ section{padding-block:80px}
   .map-card{min-height:0}
 }
 @media (max-width:380px){.logo img{height:26px}}
+
+.slide .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,72,74,.9) 0%,rgba(0,100,102,.6) 45%,rgba(0,100,102,.05) 85%)}
+.store-photo{width:100%;aspect-ratio:16/8;object-fit:cover;display:block;background:var(--gray)}
+.about-photo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block}
+.board .thumb img{width:100%;height:100%;object-fit:cover}
+.tab .tel{display:block;margin-top:-6px;margin-bottom:10px;font-size:14px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.map-bar .tel{font-weight:700;color:var(--ink-2);margin-left:8px;font-size:14px}
+@media (max-width:720px){.slide .shade{background:linear-gradient(180deg,rgba(0,72,74,.92) 0%,rgba(0,100,102,.65) 60%,rgba(0,100,102,.3) 100%)}}
 </style>
 </head>
 <body>
@@ -274,18 +283,7 @@ section{padding-block:80px}
     <div class="wrap">
       <div class="slider" id="slider" aria-roledescription="carousel" aria-label="주요 소식">
         <div class="slide on" role="group" aria-roledescription="slide" aria-label="1 / 3">
-          <svg class="bg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00AFBB"/><stop offset="1" stop-color="#007D80"/></linearGradient></defs>
-            <rect width="1200" height="460" fill="url(#g1)"/>
-            <circle cx="930" cy="150" r="80" fill="#EE87B4" opacity=".9"/>
-            <circle cx="930" cy="150" r="125" fill="#EE87B4" opacity=".15"/>
-            <path d="M560 340C700 285 840 290 980 320S1150 330 1200 300V460H560Z" fill="#7FD3CF" opacity=".55"/>
-            <path d="M480 390C680 345 900 350 1200 370V460H480Z" fill="#00676A"/>
-            <g fill="none" stroke="#7FD3CF" stroke-width="4" stroke-linecap="round" opacity=".5"><path d="M520 420C720 392 950 394 1200 410"/><path d="M560 446C760 420 960 420 1200 436"/></g>
-            <g transform="translate(760 395)"><path d="M0 0v-30" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M0-22c0-14 10-21 22-21 0 14-10 21-22 21z" fill="#B7E8E4"/><path d="M0-17c0-11-8-16-18-16 0 11 8 16 18 16z" fill="#fff"/></g>
-            <g transform="translate(880 388)"><path d="M0 0v-24" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M0-18c0-11 8-17 18-17 0 11-8 17-18 17z" fill="#B7E8E4"/><path d="M0-14c0-9-6-13-14-13 0 9 6 13 14 13z" fill="#fff"/></g>
-            <g transform="translate(1010 392)"><path d="M0 0v-28" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M0-20c0-13 9-19 20-19 0 13-9 19-20 19z" fill="#B7E8E4"/><path d="M0-16c0-10-7-15-16-15 0 10 7 15 16 15z" fill="#fff"/></g>
-          </svg>
+          <img class="photo" src="assets/store-jisan.avif" alt="" aria-hidden="true"><div class="shade" aria-hidden="true"></div>
           <div class="copy">
             <span class="tag">푸른평화 소비자생활협동조합</span>
             <h2>자연과 상생,<br>이웃과 협동</h2>
@@ -367,6 +365,7 @@ section{padding-block:80px}
         </ul>
       </div>
       <div class="values" id="values">
+        <img class="about-photo" src="assets/store-gosan.avif" alt="푸른평화생협 매장 안 생활재 진열대" loading="lazy">
         <div class="value"><div class="ic" style="background:var(--teal-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#007D80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27V14"/><path d="M16 17c0-5 3.5-8 9-8 0 5-3.5 8-9 8z"/><path d="M16 20c0-4.4-3-7-7.5-7 0 4.4 3 7 7.5 7z"/><path d="M6 27h20"/></svg></div><div><h3>안전한 먹거리</h3><p>친환경으로 기른 농산물과 꼼꼼히 살핀 가공품을 공급합니다.</p></div></div>
         <div class="value"><div class="ic" style="background:var(--pink-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#B8457A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="10" r="4"/><circle cx="22" cy="11" r="3.4"/><path d="M4 26c0-4 3-7 7-7s7 3 7 7"/><path d="M17.5 26c0-3.3 2-6 5-6s5 2.7 5 6"/></svg></div><div><h3>이웃과 협동</h3><p>조합원과 생산자가 서로 믿고 오래 가는 약속을 지켜 갑니다.</p></div></div>
         <div class="value"><div class="ic" style="background:var(--blue-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#2480C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11"/><path d="M5 16h22"/><path d="M16 5c3.5 3.3 5 7 5 11s-1.5 7.7-5 11c-3.5-3.3-5-7-5-11s1.5-7.7 5-11z"/></svg></div><div><h3>자연과 상생</h3><p>지역 농업을 살리고 지구를 생각하는 살림을 함께 실천합니다.</p></div></div>
@@ -392,8 +391,9 @@ section{padding-block:80px}
       <div class="store-ui">
         <div class="tabs" role="tablist" aria-label="매장 선택" id="tabs"></div>
         <div class="map-card" role="tabpanel" id="panel" style="background:#fff">
+          <img class="store-photo" id="storePhoto" alt="" src="assets/store-sangin.avif">
           <iframe id="map" title="매장 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          <div class="map-bar"><b id="mapName"></b><div class="links"><a id="naver" target="_blank" rel="noopener">네이버 지도</a><a id="kakao" target="_blank" rel="noopener">카카오맵</a></div></div>
+          <div class="map-bar"><span><b id="mapName"></b><a class="tel" id="mapTel"></a></span><div class="links"><a id="naver" target="_blank" rel="noopener">네이버 지도</a><a id="kakao" target="_blank" rel="noopener">카카오맵</a></div></div>
         </div>
       </div>
       <p class="fine">명절·공휴일 영업시간은 매장마다 다를 수 있어요. 인스타그램 공지를 확인해 주세요.</p>
@@ -436,9 +436,9 @@ section{padding-block:80px}
 
   // 매장 정보 (시간은 24시 기준, 휴무는 null)
   var STORES = [
-    {id:'sangin', name:'상인점', addr:'대구 달서구 상인로 116-1', wd:[10,19], sat:[10,18], sun:null},
-    {id:'jisan',  name:'지산점', addr:'대구 수성구 지산로3길 128', wd:[10,19], sat:[10,18], sun:[9,13]},
-    {id:'gosan',  name:'고산점', addr:'대구 수성구 시지로3길 48', wd:[10,19], sat:[10,18], sun:null}
+    {id:'sangin', name:'상인점', addr:'대구 달서구 상인로 116-1', tel:'053-636-3590', photo:'assets/store-sangin.avif', wd:[10,19], sat:[10,18], sun:null},
+    {id:'jisan',  name:'지산점', addr:'대구 수성구 지산로3길 128', tel:'053-782-3379', photo:'assets/store-jisan.avif', wd:[10,19], sat:[10,18], sun:[9,13]},
+    {id:'gosan',  name:'고산점', addr:'대구 수성구 시지로3길 48', tel:'053-794-4021', photo:'assets/store-gosan.avif', wd:[10,19], sat:[10,18], sun:null}
   ];
 
   // 소식 목록: 인스타에 올린 글 주소(link)와 함께 맨 위에 추가하세요. 최신 4개만 보여요.
@@ -495,7 +495,7 @@ section{padding-block:80px}
   /* 소식 카드 */
   var BOARDS=[
     {k:'goods',title:'생활재 소식',art:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#E4F4F3"/><circle cx="230" cy="70" r="46" fill="#00AFBB" opacity=".35"/><path d="M80 170l20-80h120l20 80z" fill="#fff"/><path d="M120 90c0-26 16-40 40-40s40 14 40 40" fill="none" stroke="#007D80" stroke-width="7" stroke-linecap="round"/><circle cx="140" cy="128" r="18" fill="#EE87B4"/><circle cx="180" cy="134" r="14" fill="#F3C63F"/><path d="M160 100c0-14 9-20 20-20 0 14-9 20-20 20z" fill="#00AFBB"/></svg>'},
-    {k:'store',title:'매장 소식',art:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#FCEAF2"/><rect x="90" y="70" width="140" height="100" rx="6" fill="#fff"/><path d="M80 74h160l-12-30H92z" fill="#EE87B4"/><path d="M80 74h160" stroke="#B8457A" stroke-width="4"/><rect x="140" y="112" width="40" height="58" rx="4" fill="#E4F4F3"/><rect x="104" y="92" width="26" height="22" rx="3" fill="#E2EEF8"/><rect x="190" y="92" width="26" height="22" rx="3" fill="#E2EEF8"/></svg>'},
+    {k:'store',title:'매장 소식',art:'<img src="assets/store-sangin.avif" alt="" loading="lazy">'},
     {k:'farm',title:'생산지 이야기',art:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#E2EEF8"/><circle cx="250" cy="60" r="26" fill="#EE87B4"/><path d="M0 130c80-30 160-30 320 0v70H0z" fill="#7FD3CF"/><path d="M0 160c100-24 200-24 320 0v40H0z" fill="#007D80"/><g fill="none" stroke="#B7E8E4" stroke-width="4" stroke-linecap="round"><path d="M20 182c90-18 190-18 280 0"/></g><g transform="translate(110 150)"><path d="M0 0v-20" stroke="#fff" stroke-width="3"/><path d="M0-14c0-9 6-14 14-14 0 9-6 14-14 14z" fill="#fff"/></g><g transform="translate(180 148)"><path d="M0 0v-20" stroke="#fff" stroke-width="3"/><path d="M0-14c0-9 6-14 14-14 0 9-6 14-14 14z" fill="#fff"/></g></svg>'}
   ];
   document.getElementById('boards').innerHTML=BOARDS.map(function(b){
@@ -515,7 +515,7 @@ section{padding-block:80px}
   function row(k,label,t){return '<tr'+(k===key?' class="now"':'')+'><td>'+label+'</td><td'+(t?'':' class="off"')+'>'+(t?fmt(t[0])+' ~ '+fmt(t[1]):'휴무')+'</td></tr>'}
   tabs.innerHTML=STORES.map(function(s,i){var st=status(s,now);
     return '<button class="tab" type="button" role="tab" id="tab-'+s.id+'" aria-controls="panel" aria-selected="'+(i===0)+'" tabindex="'+(i===0?0:-1)+'" data-i="'+i+'">'+
-      '<span class="r1"><h3>'+s.name+'</h3><span class="pill'+(st.open?' open':'')+'">'+st.txt+'</span></span><p class="addr">'+s.addr+'</p>'+
+      '<span class="r1"><h3>'+s.name+'</h3><span class="pill'+(st.open?' open':'')+'">'+st.txt+'</span></span><p class="addr">'+s.addr+'</p><span class="tel">☎ '+s.tel+'</span>'+
       '<table class="hours"><tbody>'+row('wd','월 ~ 금',s.wd)+row('sat','토요일',s.sat)+row('sun','일요일',s.sun)+'</tbody></table></button>'}).join('');
   var btns=tabs.querySelectorAll('.tab');
   function enc(s){return encodeURIComponent(s)}
@@ -525,6 +525,8 @@ section{padding-block:80px}
     document.getElementById('panel').setAttribute('aria-labelledby','tab-'+s.id);
     document.getElementById('map').src='https://maps.google.com/maps?q='+enc(s.addr)+'&hl=ko&z=16&output=embed';
     document.getElementById('mapName').textContent='푸른평화생협 '+s.name;
+    var ph=document.getElementById('storePhoto');ph.src=s.photo;ph.alt='푸른평화생협 '+s.name+' 매장 사진';
+    var mt=document.getElementById('mapTel');mt.textContent=s.tel;mt.href='tel:'+s.tel.replace(/-/g,'');
     document.getElementById('naver').href='https://map.naver.com/p/search/'+enc(s.addr);
     document.getElementById('kakao').href='https://map.kakao.com/link/search/'+enc(s.addr)}
   btns.forEach(function(b){b.addEventListener('click',function(){select(+b.dataset.i)})});
@@ -535,7 +537,7 @@ section{padding-block:80px}
 
   /* 푸터 매장 */
   function line(label,t){return label+' '+(t?fmt(t[0])+'~'+fmt(t[1]):'휴무')}
-  document.getElementById('fshops').innerHTML=STORES.map(function(s){return '<div><h4>'+s.name+'</h4>'+s.addr+'<br>'+line('평일',s.wd)+' · '+line('토',s.sat)+'<br>'+line('일',s.sun)+'</div>'}).join('');
+  document.getElementById('fshops').innerHTML=STORES.map(function(s){return '<div><h4>'+s.name+'</h4>'+s.addr+'<br>☎ <a href="tel:'+s.tel.replace(/-/g,'')+'">'+s.tel+'</a><br>'+line('평일',s.wd)+' · '+line('토',s.sat)+'<br>'+line('일',s.sun)+'</div>'}).join('');
 
   /* 모바일 메뉴 */
   var mb=document.getElementById('menuBtn'),mn=document.getElementById('mnav');
