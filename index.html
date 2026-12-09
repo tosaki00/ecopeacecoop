@@ -12,6 +12,7 @@
 <link rel="icon" href="assets/symbol.png" type="image/png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="canonical" href="https://www.ecopeacecoop.co.kr/">
+<link rel="stylesheet" href="assets/design-v2/integration.css">
 <link rel="stylesheet" href="assets/css/common.css">
 </head>
 <body data-page="home" data-root="">
@@ -25,8 +26,8 @@
   <div class="visual">
     <div class="wrap">
       <div class="slider" id="slider" aria-roledescription="carousel" aria-label="주요 소식">
-        <div class="slide on" role="group" aria-roledescription="slide" aria-label="1 / 3">
-          <img class="photo" src="assets/store-jisan.avif" alt="" aria-hidden="true"><div class="shade" aria-hidden="true"></div>
+        <div class="slide light v2 on" role="group" aria-roledescription="slide" aria-label="1 / 3">
+          <picture class="eco-v2-hero-media" aria-hidden="true"><source media="(max-width:600px)" srcset="assets/design-v2/hero/hero-mobile/01-brand.webp" width="1080" height="1200"><img src="assets/design-v2/hero/hero-pc/01-brand.webp" alt="" width="1920" height="760"></picture>
           <div class="copy">
             <span class="tag">푸른평화 소비자생활협동조합</span>
             <h2>자연과 상생,<br>이웃과 협동</h2>
@@ -34,15 +35,8 @@
             <a class="go" href="about/" data-link="about/">생협 알아보기 →</a>
           </div>
         </div>
-        <div class="slide light" role="group" aria-roledescription="slide" aria-label="2 / 3">
-          <svg class="bg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="1200" height="460" fill="#FCEAF2"/>
-            <circle cx="900" cy="230" r="190" fill="#fff"/>
-            <circle cx="840" cy="210" r="62" fill="#F0A32E"/><path d="M840 148c-6-12-18-18-30-15 6 12 18 18 30 15z" fill="#2C8A4A"/>
-            <circle cx="960" cy="190" r="48" fill="#F3C63F"/>
-            <ellipse cx="930" cy="300" rx="80" ry="34" fill="#E8E2CF"/><path d="M1000 290c20-30 40-40 60-38-10 22-30 34-60 38z" fill="#5BAA4A"/>
-            <circle cx="760" cy="310" r="30" fill="#EE87B4"/>
-          </svg>
+        <div class="slide light v2" role="group" aria-roledescription="slide" aria-label="2 / 3">
+          <picture class="eco-v2-hero-media" aria-hidden="true"><source media="(max-width:600px)" srcset="assets/design-v2/hero/hero-mobile/02-strawberry.webp" width="1080" height="1200"><img src="assets/design-v2/hero/hero-pc/02-strawberry.webp" alt="" width="1920" height="760" loading="lazy"></picture>
           <div class="copy">
             <span class="tag">이달의 제철</span>
             <h2>지금 가장<br>맛있는 것들</h2>
@@ -50,36 +44,31 @@
             <a class="go" href="goods/#season" data-link="goods/#season">제철 농산물 보기 →</a>
           </div>
         </div>
-        <div class="slide" role="group" aria-roledescription="slide" aria-label="3 / 3">
-          <svg class="bg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2480C4"/><stop offset="1" stop-color="#00AFBB"/></linearGradient></defs>
-            <rect width="1200" height="460" fill="url(#g3)"/>
-            <g transform="translate(800 70) rotate(6)"><rect width="240" height="320" rx="34" fill="#fff"/><rect x="18" y="56" width="204" height="204" rx="12" fill="#E4F4F3"/><circle cx="120" cy="158" r="48" fill="#EE87B4"/><path d="M120 120c0-20 14-30 32-30 0 20-14 30-32 30z" fill="#00AFBB"/><rect x="18" y="20" width="90" height="16" rx="8" fill="#E1E6E6"/><rect x="18" y="276" width="140" height="12" rx="6" fill="#E1E6E6"/><rect x="18" y="296" width="100" height="12" rx="6" fill="#E1E6E6"/></g>
-            <circle cx="770" cy="110" r="22" fill="#EE87B4"/><circle cx="1090" cy="380" r="30" fill="#fff" opacity=".25"/>
-          </svg>
+        <div class="slide light eco-v2-social" role="group" aria-roledescription="slide" aria-label="3 / 3">
           <div class="copy">
             <span class="tag">새 소식</span>
             <h2>인스타그램을<br>시작했어요</h2>
             <p>새로 들어온 생활재와 매장 소식을 가장 먼저 전해 드려요.</p>
             <a class="go" href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener">@ecopeacecoop 팔로우 →</a>
           </div>
+          <img class="social-img" src="assets/design-v2/quick-banners/instagram.webp" alt="" width="800" height="400" loading="lazy">
         </div>
         <div class="ctrl"><div class="dots" id="dots"></div><button class="pause" id="pause" type="button" aria-label="자동 넘김 멈춤">❚❚</button></div>
       </div>
 
       <!-- 바로가기 배너 3개 -->
       <div class="quick3">
-        <a class="q q1" href="stores/" data-link="stores/">
-          <small>매장 안내</small><b>가까운 매장<br>찾아보기</b><span class="arr">상인 · 지산 · 고산 →</span>
-          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12c-16 0-28 12-28 28 0 22 28 48 28 48s28-26 28-48c0-16-12-28-28-28z" fill="#00AFBB" opacity=".55"/><circle cx="50" cy="40" r="10" fill="#fff"/></svg>
+        <a class="q q1 has-img" href="stores/" data-link="stores/">
+          <img class="eco-v2-quick-image" src="assets/store-jisan.avif" alt="" width="900" height="450" loading="lazy">
+          <span class="qt"><small>매장 안내</small><b>가까운 매장<br>찾아보기</b><span class="arr">상인 · 지산 · 고산 →</span></span>
         </a>
-        <a class="q q2" href="goods/#season" data-link="goods/#season">
-          <small>이달의 제철</small><b id="qMonth">12월에 맛있는<br>제철 먹거리</b><span class="arr">보러 가기 →</span>
-          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="52" cy="58" r="30" fill="#EE87B4" opacity=".6"/><path d="M52 28c-3-9-11-13-19-11 3 9 11 13 19 11z" fill="#00AFBB"/></svg>
+        <a class="q q2 has-img" href="goods/#season" data-link="goods/#season">
+          <img class="eco-v2-quick-image" src="assets/design-v2/quick-banners/season.webp" alt="" width="800" height="400" loading="lazy">
+          <span class="qt"><small>이달의 제철</small><b id="qMonth">12월에 맛있는<br>제철 먹거리</b><span class="arr">보러 가기 →</span></span>
         </a>
-        <a class="q q3" href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener">
-          <small>인스타그램</small><b>생활재 소식<br>받아보기</b><span class="arr">@ecopeacecoop →</span>
-          <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#2480C4" stroke-width="7" opacity=".5"><rect x="22" y="22" width="60" height="60" rx="18"/><circle cx="52" cy="52" r="14"/></svg>
+        <a class="q q3 has-img" href="https://www.instagram.com/ecopeacecoop/" target="_blank" rel="noopener">
+          <img class="eco-v2-quick-image" src="assets/design-v2/quick-banners/instagram.webp" alt="" width="800" height="400" loading="lazy">
+          <span class="qt"><small>인스타그램</small><b>생활재 소식<br>받아보기</b><span class="arr">@ecopeacecoop →</span></span>
         </a>
       </div>
     </div>
@@ -109,7 +98,7 @@
         </ul>
       </div>
       <div class="values" id="values">
-        <img class="about-photo" src="assets/store-gosan.avif" alt="푸른평화생협 매장 안 생활재 진열대" loading="lazy">
+        <img class="about-photo eco-v2-about-image" src="assets/design-v2/brand-images/about.webp" alt="제철 반찬으로 차린 집밥 식탁 연출 이미지" width="1200" height="600" loading="lazy">
         <div class="value"><div class="ic" style="background:var(--teal-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#007D80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27V14"/><path d="M16 17c0-5 3.5-8 9-8 0 5-3.5 8-9 8z"/><path d="M16 20c0-4.4-3-7-7.5-7 0 4.4 3 7 7.5 7z"/><path d="M6 27h20"/></svg></div><div><h3>안전한 먹거리</h3><p>친환경으로 기른 농산물과 꼼꼼히 살핀 가공품을 공급합니다.</p></div></div>
         <div class="value"><div class="ic" style="background:var(--pink-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#B8457A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="10" r="4"/><circle cx="22" cy="11" r="3.4"/><path d="M4 26c0-4 3-7 7-7s7 3 7 7"/><path d="M17.5 26c0-3.3 2-6 5-6s5 2.7 5 6"/></svg></div><div><h3>이웃과 협동</h3><p>조합원과 생산자가 서로 믿고 오래 가는 약속을 지켜 갑니다.</p></div></div>
         <div class="value"><div class="ic" style="background:var(--blue-t)"><svg viewBox="0 0 32 32" fill="none" stroke="#2480C4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11"/><path d="M5 16h22"/><path d="M16 5c3.5 3.3 5 7 5 11s-1.5 7.7-5 11c-3.5-3.3-5-7-5-11s1.5-7.7 5-11z"/></svg></div><div><h3>자연과 상생</h3><p>지역 농업을 살리고 지구를 생각하는 살림을 함께 실천합니다.</p></div></div>
@@ -157,6 +146,7 @@
 <!-- 공통 푸터 (assets/js/layout.js) -->
 <div id="site-footer"></div>
 
+<script src="assets/design-v2/integration.js"></script>
 <script src="assets/js/site-config.js"></script>
 <script src="assets/js/site-data.js"></script>
 <script src="assets/js/layout.js"></script>

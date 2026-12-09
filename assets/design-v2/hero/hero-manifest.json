@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hero-pc/01-brand.webp",
+    "width": 1920,
+    "height": 760,
+    "source": "AI generated illustrative photograph"
+  },
+  {
+    "file": "hero-pc/02-strawberry.webp",
+    "width": 1920,
+    "height": 760,
+    "source": "AI generated illustrative photograph"
+  },
+  {
+    "file": "hero-pc/03-citrus.webp",
+    "width": 1920,
+    "height": 760,
+    "source": "AI generated illustrative photograph"
+  },
+  {
+    "file": "hero-mobile/01-brand.webp",
+    "width": 1080,
+    "height": 1200,
+    "source": "AI generated illustrative photograph"
+  },
+  {
+    "file": "hero-mobile/02-strawberry.webp",
+    "width": 1080,
+    "height": 1200,
+    "source": "AI generated illustrative photograph"
+  },
+  {
+    "file": "hero-mobile/03-citrus.webp",
+    "width": 1080,
+    "height": 1200,
+    "source": "AI generated illustrative photograph"
+  }
+]

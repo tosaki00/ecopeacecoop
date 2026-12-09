@@ -62,7 +62,12 @@
   /* ── 이달의 제철 ── */
   if($('mo')) $('mo').innerHTML=m+'<small>월</small>';
   if($('qMonth')) $('qMonth').innerHTML=m+'월에 맛있는<br>제철 먹거리';
-  if($('veg')) $('veg').innerHTML=SEASON[m].map(function(v){return '<li><div class="dot" style="background:'+v[1]+'" aria-hidden="true"></div>'+v[0]+'</li>'}).join('');
+  // 품목 이미지: design-v2 의 EcoDesignV2.produceURL(품목명). 이미지가 없거나 못 불러오면 기존 도형으로 표시
+  var V2=window.EcoDesignV2;
+  if($('veg')) $('veg').innerHTML=SEASON[m].map(function(v){
+    var url=V2?V2.produceURL(v[0],''):'';
+    var img=url?'<img class="eco-v2-produce-image" src="'+esc(url)+'" alt="'+esc(v[0])+' 참고 이미지" width="360" height="360" loading="lazy" onerror="this.parentNode.classList.remove(\'has-img\');this.remove()">':'';
+    return '<li'+(url?' class="has-img"':'')+'>'+img+'<div class="dot" style="background:'+v[1]+'" aria-hidden="true"></div>'+esc(v[0])+'</li>'}).join('');
 
   /* ── 매장 탭 + 지도 (매장 안내 페이지) ── */
   (function(){

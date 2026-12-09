@@ -1,0 +1,626 @@
+[
+  {
+    "name": "시금치",
+    "file": "시금치.webp",
+    "alt": "시금치 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "무",
+    "file": "무.webp",
+    "alt": "무 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "배추",
+    "file": "배추.webp",
+    "alt": "배추 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "귤",
+    "file": "귤.webp",
+    "alt": "귤 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "우엉",
+    "file": "우엉.webp",
+    "alt": "우엉 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "연근",
+    "file": "연근.webp",
+    "alt": "연근 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "냉이",
+    "file": "냉이.webp",
+    "alt": "냉이 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "달래",
+    "file": "달래.webp",
+    "alt": "달래 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "한라봉",
+    "file": "한라봉.webp",
+    "alt": "한라봉 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "쑥",
+    "file": "쑥.webp",
+    "alt": "쑥 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "봄동",
+    "file": "봄동.webp",
+    "alt": "봄동 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "딸기",
+    "file": "딸기.webp",
+    "alt": "딸기 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      356,
+      356
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "미나리",
+    "file": "미나리.webp",
+    "alt": "미나리 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      126
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "두릅",
+    "file": "두릅.webp",
+    "alt": "두릅 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      175,
+      126
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "취나물",
+    "file": "취나물.webp",
+    "alt": "취나물 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      126
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "양배추",
+    "file": "양배추.webp",
+    "alt": "양배추 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      191,
+      126
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "양파",
+    "file": "양파.webp",
+    "alt": "양파 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      185,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "마늘종",
+    "file": "마늘종.webp",
+    "alt": "마늘종 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "완두콩",
+    "file": "완두콩.webp",
+    "alt": "완두콩 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "참외",
+    "file": "참외.webp",
+    "alt": "참외 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      183,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "상추",
+    "file": "상추.webp",
+    "alt": "상추 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "아스파라거스",
+    "file": "아스파라거스.webp",
+    "alt": "아스파라거스 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      175,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "감자",
+    "file": "감자.webp",
+    "alt": "감자 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "매실",
+    "file": "매실.webp",
+    "alt": "매실 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      191,
+      117
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "오이",
+    "file": "오이.webp",
+    "alt": "오이 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      185,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "애호박",
+    "file": "애호박.webp",
+    "alt": "애호박 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "블루베리",
+    "file": "블루베리.webp",
+    "alt": "블루베리 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "마늘",
+    "file": "마늘.webp",
+    "alt": "마늘 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      183,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "옥수수",
+    "file": "옥수수.webp",
+    "alt": "옥수수 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "복숭아",
+    "file": "복숭아.webp",
+    "alt": "복숭아 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      175,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "토마토",
+    "file": "토마토.webp",
+    "alt": "토마토 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "가지",
+    "file": "가지.webp",
+    "alt": "가지 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      191,
+      109
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "수박",
+    "file": "수박.webp",
+    "alt": "수박 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      185,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "풋고추",
+    "file": "풋고추.webp",
+    "alt": "풋고추 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "포도",
+    "file": "포도.webp",
+    "alt": "포도 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "고추",
+    "file": "고추.webp",
+    "alt": "고추 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      183,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "깻잎",
+    "file": "깻잎.webp",
+    "alt": "깻잎 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "사과",
+    "file": "사과.webp",
+    "alt": "사과 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      175,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "배",
+    "file": "배.webp",
+    "alt": "배 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "고구마",
+    "file": "고구마.webp",
+    "alt": "고구마 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      191,
+      120
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "밤",
+    "file": "밤.webp",
+    "alt": "밤 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      185,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "대추",
+    "file": "대추.webp",
+    "alt": "대추 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "표고버섯",
+    "file": "표고버섯.webp",
+    "alt": "표고버섯 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "단감",
+    "file": "단감.webp",
+    "alt": "단감 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      183,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "땅콩",
+    "file": "땅콩.webp",
+    "alt": "땅콩 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      181,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "생강",
+    "file": "생강.webp",
+    "alt": "생강 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      175,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "쪽파",
+    "file": "쪽파.webp",
+    "alt": "쪽파 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      180,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  },
+  {
+    "name": "유자",
+    "file": "유자.webp",
+    "alt": "유자 참고 이미지",
+    "width": 360,
+    "height": 360,
+    "source_crop_px": [
+      191,
+      115
+    ],
+    "status": "review_required",
+    "ai_generated": true
+  }
+]

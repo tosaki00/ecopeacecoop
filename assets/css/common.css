@@ -361,3 +361,98 @@ html:has(.subnav){scroll-padding-top:calc(var(--hdr-h) + 70px)}
   .ftr{padding-top:28px}
 }
 .mnav summary .draft-tag{margin:0 auto 0 8px;align-self:center}
+
+/* ════════════════════════════════════════════════════════════
+   메인 디자인 v2 연결 (assets/design-v2/integration.css 와 함께 사용)
+   - 기존 슬라이드·바로가기·제철·조합 소개 구조에 v2 이미지를 붙이는 연결 규칙만 둡니다.
+   - 이 블록과 index.html 의 v2 이미지 줄을 되돌리면 이전 모양으로 돌아갑니다.
+   ════════════════════════════════════════════════════════════ */
+/* 메인 슬라이드 */
+.slider{border-radius:var(--radius);background:var(--ivory)}
+.slide{isolation:isolate}
+.slide .eco-v2-hero-media img{object-position:center}
+.slide.light h2{color:var(--deep)}
+.slide.light p{color:var(--ink-2);opacity:1}
+.slide.light .tag{background:#fff;color:var(--teal);box-shadow:0 1px 0 var(--line)}
+.slide.v2 .copy{max-width:min(600px,48%)}
+/* 3번 인스타그램: 문구 + SNS 이미지 2단 */
+.slide.eco-v2-social{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:0;border-radius:0}
+.slide.eco-v2-social .copy{max-width:none}
+.slide.eco-v2-social .social-img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* 바로가기 배너: 왼쪽 문구 + 오른쪽 이미지 (기존 배치 유지) */
+.q.has-img{padding:0;min-height:170px;display:grid;grid-template-columns:1fr 44%;border-radius:var(--radius)}
+.q.has-img .qt{display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:24px 22px 22px 26px}
+.q.has-img .eco-v2-quick-image{order:2;width:100%;height:100%;aspect-ratio:auto;border-radius:0}
+.q.has-img b{font-size:21px}
+
+/* 이달의 제철: 품목 이미지 (불러오지 못하면 기존 도형 표시) */
+.veg li.has-img{padding:10px 10px 14px}
+.veg li.has-img .dot{display:none}
+.veg li .eco-v2-produce-image{height:auto;margin-bottom:10px}
+
+/* 생협 소개: 이미지 + 가치 카드 간소화 */
+.about-photo.eco-v2-about-image{aspect-ratio:2/1;height:auto;border-radius:var(--radius)}
+.values{gap:10px}
+.value{padding:14px 18px;gap:14px;border-radius:var(--radius)}
+.value .ic{width:44px;height:44px}.value .ic svg{width:24px;height:24px}
+.value h3{font-size:16px}.value p{font-size:14px}
+
+@media (max-width:1024px) and (min-width:721px){
+  .q.has-img{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .q.has-img .eco-v2-quick-image{order:0;aspect-ratio:2/1;height:auto}
+  .q.has-img .qt{padding:16px 18px 18px}
+  .q.has-img b{font-size:19px}
+}
+@media (max-width:1024px){
+  .slide.v2 .copy{max-width:min(440px,46%);padding-right:0}
+  .slide.v2 p{font-size:16px}
+}
+@media (max-width:1024px) and (min-width:721px){
+  .veg{grid-template-columns:repeat(6,1fr);gap:10px}
+  .veg li.has-img{padding:6px 6px 10px;font-size:14px}
+  .slider{height:400px}
+  .slide{align-items:flex-start;padding-top:40px}
+  .slide p{margin:12px 0 20px}
+  .slide .go{height:44px}
+  .slide.eco-v2-social{padding-top:0;align-items:center}
+}
+@media (max-width:720px){
+  /* 슬라이드: 모바일 이미지(상단 여백) 위에 문구 */
+  .slider{height:440px}
+  .slide{padding-top:28px}
+  .slide.v2 .copy,.slide.eco-v2-social .copy{max-width:100%}
+  .slide .tag{font-size:12px;padding:4px 12px;margin-bottom:12px}
+  .slide h2{font-size:27px}
+  .slide p{font-size:15px;margin:10px 0 16px}
+  .slide .go{height:42px;padding:0 18px;font-size:15px}
+  .slide.eco-v2-social{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-items:stretch;padding-top:0}
+  .slide.eco-v2-social .copy{padding-top:28px;padding-bottom:12px}
+  .slide.eco-v2-social .social-img{min-height:0}
+  /* 바로가기: 한 줄 카드 */
+  .quick3{gap:10px;margin-top:12px}
+  .q.has-img{min-height:112px;grid-template-columns:1fr 42%}
+  .q.has-img .qt{padding:16px 16px 16px 18px;gap:4px}
+  .q.has-img b{font-size:18px}
+  /* 섹션 간격 · 제목 */
+  section{padding-block:44px}
+  .sec-h{margin-bottom:22px}
+  .sec-h h2{font-size:24px}
+  .more{margin-top:20px}
+  .season-box{padding:20px;gap:16px}
+  .season-box .mo{font-size:56px}.season-box .mo small{font-size:22px}
+  .veg li.has-img{padding:6px 6px 10px;font-size:14px}
+  .veg li .eco-v2-produce-image{margin-bottom:6px}
+  .about-grid{gap:24px}
+  .history li{min-width:0;flex:1;padding:10px 12px}
+  .history b{font-size:19px}
+  .icons{row-gap:18px}
+  /* 푸터: 정보는 그대로, 간격만 줄임 */
+  .ftr{padding-top:28px}
+  .ftr .top{gap:20px;padding-bottom:20px}
+  .ftr p{margin-top:10px}
+  .ftr .sns{margin-top:12px}
+  .ftr .shops{gap:14px}
+  .ftr .shops div{line-height:1.6}
+  .ftr .fnav{padding-bottom:18px}
+}

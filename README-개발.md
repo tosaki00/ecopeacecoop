@@ -29,3 +29,9 @@
 - 색: 청록 #007D80, 분홍 #EE87B4(공식 CI 유지) / 진한 청록 #005456, 보조 분홍 #D76898, 아이보리 #F7F5EF, 민트 #EAF4F1, 블러시 #F9EDF2
 - 아이콘: `assets/icons/` SVG 12종 (현재 헤더 메뉴 버튼, 푸터 인스타그램에 사용)
 - 글꼴: Pretendard (jsDelivr, 모든 페이지 head에 연결)
+
+## 메인 디자인 v2
+- 이미지와 연결 도구: `assets/design-v2/` (integration.css·integration.js, 메인 배너, 바로가기, 제철 48종, 조합 소개 이미지)
+- 연결 규칙: `assets/css/common.css` 맨 끝 "메인 디자인 v2 연결" 블록
+- 제철 이미지는 `site-data.js` 의 품목명으로 찾아요(`EcoDesignV2.produceURL`). 새 품목을 넣으면 `assets/design-v2/seasonal-produce/품목명.webp` 와 integration.js 의 품목 목록에 추가하세요. 이미지가 없으면 기존 색 도형으로 보여요.
+- 사진은 모두 AI 참고 이미지라 실제 판매 상품·생산지 사진으로 설명하지 않아요.
