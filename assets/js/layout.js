@@ -78,7 +78,7 @@
       '<header class="hdr'+(navPages.length>5?' nav-many':'')+'"><div class="wrap">'+
         '<a class="logo" href="'+esc(href(''))+'"><img src="'+ROOT+'assets/logo.png" alt="'+esc(C.siteName)+'" width="418" height="48"></a>'+
         '<nav aria-label="주 메뉴"><ul class="gnb">'+gnb+'</ul></nav>'+
-        '<button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><span></span></button>'+
+        '<button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><img class="ico" src="'+ROOT+'assets/icons/menu.svg" alt="" width="24" height="24"></button>'+
       '</div><div class="mnav" id="mnav">'+mnav+'</div></header>';
 
     var mb=document.getElementById('menuBtn'), mn=document.getElementById('mnav');
@@ -114,7 +114,7 @@
       '<footer class="ftr"><div class="wrap"><div class="top"><div>'+
         '<span class="flogo"><img src="'+ROOT+'assets/logo.png" alt="'+esc(C.siteName)+'" width="418" height="48"></span>'+
         '<p>'+esc(C.slogan)+'</p>'+
-        '<div class="sns"><a href="'+esc(D.instagram)+'" target="_blank" rel="noopener" aria-label="인스타그램"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></a></div>'+
+        '<div class="sns"><a href="'+esc(D.instagram)+'" target="_blank" rel="noopener" aria-label="인스타그램"><img class="ico" src="'+ROOT+'assets/icons/instagram.svg" alt="" width="20" height="20"></a></div>'+
       '</div><div class="shops">'+shops+'</div></div>'+
       '<nav class="fnav" aria-label="사이트 메뉴">'+fnav+'</nav></div>'+
       '<div class="bottom wrap"><span>© '+new Date().getFullYear()+' '+esc(C.siteName)+'. All rights reserved.</span><span><a href="'+esc(D.instagram)+'" target="_blank" rel="noopener">@ecopeacecoop</a></span></div></footer>';

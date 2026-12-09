@@ -283,3 +283,81 @@ html:has(.subnav){scroll-padding-top:150px}
 .boards.boards-1{grid-template-columns:minmax(0,440px)}
 .gnb>li>a{white-space:nowrap}
 .gnb .draft-tag{display:inline-block;font-size:0;width:7px;height:7px;padding:0;margin-left:4px;background:var(--pink);vertical-align:6px}
+
+/* ════════════════════════════════════════════════════════════
+   디자인 시스템 v1 (2026-12 승인) — 공통 헤더·푸터·토큰
+   - 공식 CI 색 유지: 청록 #007D80, 분홍 #EE87B4
+   - 추가 승인 색: 진한 청록 #005456, 보조 분홍 #D76898, 아이보리·민트·블러시 배경
+   - 위의 기존 규칙은 지우지 않고 이 블록에서 덮어씁니다. 이 블록을 지우면 이전 모양으로 돌아갑니다.
+   ════════════════════════════════════════════════════════════ */
+:root{
+  --deep:#005456;      /* 제목 · 강조 텍스트 */
+  --pink-2:#D76898;    /* 보조 분홍 (포커스 · 작은 강조) */
+  --ivory:#F7F5EF;     /* 상단 메뉴 줄 · 콘텐츠 배경 */
+  --mint:#EAF4F1;      /* 보조 배경 (서브 타이틀 · 푸터) */
+  --blush:#F9EDF2;     /* 보조 배경 */
+  --muted:#606E69;
+  --radius:12px;       /* 카드 모서리 */
+  --radius-btn:8px;    /* 버튼 모서리 */
+  --max:1440px;        /* PC 최대 폭 */
+  --hdr-h:88px;        /* 헤더 높이 (모바일 64px) */
+}
+:focus-visible{outline:3px solid var(--pink-2);outline-offset:3px}
+.wrap{max-width:var(--max);padding-inline:40px}
+.ico{width:24px;height:24px;display:block}
+
+/* 상단 메뉴 줄 */
+.util{background:var(--ivory);color:var(--deep);font-size:13px;border-bottom:1px solid var(--line)}
+.util .wrap{height:36px}
+.util .slogan{opacity:1}
+.util li a{opacity:1;color:var(--deep)}
+.util li+li a{border-left:1px solid rgba(0,84,86,.18)}
+.util li a:hover{color:var(--teal)}
+.util li a.strong{color:var(--teal)}
+
+/* 헤더 · GNB */
+.hdr .wrap{height:var(--hdr-h)}
+.gnb>li>a{font-size:16px;font-weight:650;color:var(--ink);padding:0 22px}
+.gnb>li>a::after{left:22px;right:22px}
+.gnb>li:hover>a,.gnb>li:focus-within>a,.gnb>li.on>a{color:var(--teal)}
+.sub{border-radius:0 0 var(--radius) var(--radius)}
+.sub a:hover{background:var(--mint)}
+.menu-btn{border-radius:var(--radius-btn)}
+.menu-btn:hover{background:var(--mint)}
+.mnav summary::after{color:var(--teal)}
+.mnav details a{background:var(--ivory)}
+
+/* 서브페이지 타이틀 · 하위 탭 */
+.page-head{background:var(--mint)}
+.page-head .wrap{padding-block:44px 38px}
+.page-head h1{color:var(--deep)}
+.page-head p{color:var(--muted)}
+.subnav{top:var(--hdr-h)}
+html{scroll-padding-top:calc(var(--hdr-h) + 30px)}
+html:has(.subnav){scroll-padding-top:calc(var(--hdr-h) + 70px)}
+
+/* 공통 버튼 · 카드 */
+.btn{border-radius:var(--radius-btn)}
+.btn.line{border-width:1px}
+.panel{border-radius:var(--radius)}
+
+/* 푸터 */
+.ftr{background:#F0F4F1;color:var(--muted);border-top:1px solid var(--line);font-size:13px;padding-top:44px}
+.ftr .flogo{background:none;border-radius:0;padding:0}
+.ftr .flogo img{height:32px}
+.ftr p{color:var(--muted)}
+.ftr h4{color:var(--deep)}
+.ftr .shops a{color:var(--ink)}
+.ftr .sns a{background:#fff;border:1px solid var(--line)}
+.ftr .sns a:hover{background:var(--blush);border-color:var(--pink)}
+.ftr .fnav a{color:var(--deep);opacity:1}
+.ftr .fnav a:hover{color:var(--teal)}
+.ftr .bottom{border-top:1px solid var(--line);color:var(--muted)}
+.ftr .bottom a{color:var(--deep)}
+
+@media (max-width:720px){
+  :root{--hdr-h:64px}
+  .wrap{padding-inline:20px}
+  .ftr{padding-top:28px}
+}
+.mnav summary .draft-tag{margin:0 auto 0 8px;align-self:center}

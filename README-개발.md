@@ -23,3 +23,9 @@
 - **페이지 공개**: `site-config.js`에서 `public:true` + 해당 페이지의 `robots noindex` 줄 삭제
 - **매장 정보·소식 수정**: `site-data.js`
 - **페이지 내용 채우기**: 해당 `폴더/index.html`의 `<main class="content">` 안만 수정
+
+## 디자인 시스템 v1 (공통 헤더·푸터·토큰)
+- `assets/css/common.css` 맨 끝 "디자인 시스템 v1" 블록에 색상·폭·헤더 높이·모서리 값이 모여 있어요. 기존 규칙은 그대로 두고 이 블록에서 덮어써요.
+- 색: 청록 #007D80, 분홍 #EE87B4(공식 CI 유지) / 진한 청록 #005456, 보조 분홍 #D76898, 아이보리 #F7F5EF, 민트 #EAF4F1, 블러시 #F9EDF2
+- 아이콘: `assets/icons/` SVG 12종 (현재 헤더 메뉴 버튼, 푸터 인스타그램에 사용)
+- 글꼴: Pretendard (jsDelivr, 모든 페이지 head에 연결)
